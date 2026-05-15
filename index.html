@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head><style>
+body{display:flex;justify-content:center;align-items:center;height:100vh;font-family:monospace}
+#calc{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:220px;background:#222;padding:15px;border-radius:12px}
+input{grid-column:span 3;padding:12px;font-size:18px;text-align:right;background:#333;color:#fff;border:none;border-radius:6px}
+button{padding:15px;font-size:18px;cursor:pointer;border:none;border-radius:6px;background:#444;color:#fff}
+button:active{background:#555}
+</style></head>
+<body><div id="calc">
+<input id="r" readonly>
+<button onclick="c('7')">7</button><button onclick="c('8')">8</button><button onclick="c('9')">9</button>
+<button onclick="c('4')">4</button><button onclick="c('5')">5</button><button onclick="c('6')">6</button>
+<button onclick="c('1')">1</button><button onclick="c('2')">2</button><button onclick="c('3')">3</button>
+<button onclick="c('0')">0</button><button onclick="c('.')">.</button><button onclick="try{r.value=eval(r.value)}catch{r.value='Xato'}">=</button>
+<button onclick="r.value=''">C</button>
+</div>
+<script>function c(v){document.getElementById('r').value+=v}</script>
+</body></html>
